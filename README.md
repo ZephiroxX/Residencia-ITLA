@@ -19,7 +19,7 @@ Además del registro de estudiantes, el programa permite:
 🔎 Buscar rápidamente estudiantes, módulos e incidencias desde cada pantalla.
 🖼️ Recorrido por el programa
 
-=============================================================================================
+===================================================
 
  Qué se hace aquí
 1	Inicio de sesión	Entrar con usuario y contraseña, o crear una cuenta con Regístrate.
@@ -97,4 +97,8 @@ Christopher Sosa — 2026-0199
 
 Alondra Alcántara — 2026-0149
 Breidy Martínez — 2026-0189
+
+💬 Documentacion
+Yomairy Mercedes - 2026-0084
+Joshua Mariano - 2026-0119
 <div align="center"> <sub>Proyecto Final de Programación 1 · Equipo 2</sub> </div>
