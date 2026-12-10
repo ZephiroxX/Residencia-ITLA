@@ -88,19 +88,22 @@ Ejecuta el proyecto empezando por la pantalla de inicio de sesión.
 
 El trabajo se dividió en dos frentes:
 
-🗃️ Base de datos
+🗃️ Base de datos(Backend)
 
 Wilkin Matos — 2026-1162
+
 Christopher Sosa — 2026-0199
 
-🎨 Parte gráfica
+🎨 Parte gráfica (Frontend)
 
 Alondra Alcántara — 2026-0149
+
 Breidy Martínez — 2026-0189
 
 💬 Documentacion
 
 Yomairy Mercedes - 2026-0084
+
 Joshua Mariano - 2026-0119
 
 
