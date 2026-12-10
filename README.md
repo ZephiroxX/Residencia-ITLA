@@ -86,7 +86,7 @@ Ejecuta el proyecto empezando por la pantalla de inicio de sesión.
 
 👥 Quién hizo qué
 
-El trabajo se dividió en dos frentes:
+El trabajo se dividió en tres frentes:
 
 🗃️ Base de datos(Backend)
 
