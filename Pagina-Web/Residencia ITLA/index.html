@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Documentación del Sistema de Residencia ITLA</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <p class="logo">Residencia ITLA</p>
+            <nav>
+                <a href="#nuestro-programa">Sobre nosotros</a>
+                <a href="#soporte">Soporte</a>
+                <a href="#inicio">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio">
+        <h1>Documentación del Sistema</h1>
+        <p>Toda la información necesaria para instalar, utilizar y <br> administrar el sistema de residencia del Instituto Tecnológico de las Américas (ITLA).</p>
+        <a class="boton" href="#manuales">Explorar manuales</a>
+    </section>
+
+    <section id="nuestro-programa">
+        <div class="container">
+            <div class="texto">
+                <h2>Nuestro Programa</h2>
+                <p>El Sistema de Gestión de Residencias ITLA es una aplicación de escritorio dirigida al personal administrativo, diseñada para facilitar la gestión de las residencias estudiantiles. Permite registrar, actualizar y eliminar usuarios y estudiantes, administrar el acceso mediante credenciales y visualizar el estado de las habitaciones según los módulos y edificios, contribuyendo a una mejor organización y control de los espacios disponibles.</p>
+            </div>
+        
+        </div>
+    </section>
+
+    <section id="manuales">
+        <div class="container">
+            <h2>Manuales disponibles</h2>
+            <div class="programas">
+                <article class="carta" id="carta-implementacion">
+                    <h3>Manual de Implementación</h3>
+                    <p>Contiene las instrucciones necesarias para instalar, configurar y poner en funcionamiento el Sistema de Gestión de Residencias ITLA. Incluye los requisitos técnicos, herramientas y procedimientos necesarios para garantizar una correcta implementación de la aplicación.</p>
+                    <a class="boton" href="#manual-implementacion">Ver manual +</a>
+                </article>
+                <article class="carta" id="carta-administrador">
+                    <h3>Manual de Administrador</h3>
+                    <p>Describe las funciones y herramientas administrativas del sistema, incluyendo la gestión de usuarios, permisos y configuraciones necesarias para supervisar y mantener el correcto funcionamiento de la aplicación.</p>
+                    <a class="boton" href="#manual-administrador">Ver manual +</a>
+                </article>
+                <article class="carta" id="carta-desarrollador">
+                    <h3>Manual de Desarrollador</h3>
+                    <p>Presenta la estructura técnica del proyecto, el código fuente, las tecnologías utilizadas y los componentes principales de la aplicación. También proporciona orientaciones para realizar modificaciones, solucionar errores y desarrollar futuras mejoras.</p>
+                    <a class="boton" href="#manual-desarrollador">Ver manual +</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cada manual se muestra solo cuando se hace clic en su botón (usa :target en el CSS) -->
+    <section class="manual" id="manual-implementacion">
+        <div class="container">
+            <a class="volver" href="#manuales">&larr; Volver a los manuales</a>
+            <h2>Manual de Implementación</h2>
+            <h3>Requisitos técnicos</h3>
+            <ul>
+                <li>Computadora con Windows 10 o superior.</li>
+                <li>Gestor de base de datos instalado y configurado.</li>
+                <li>Entorno de ejecución requerido por la aplicación.</li>
+            </ul>
+            <h3>Pasos de instalación</h3>
+            <ol>
+                <li>Descargar el instalador o el proyecto del sistema.</li>
+                <li>Crear la base de datos con el script incluido.</li>
+                <li>Configurar la conexión a la base de datos.</li>
+                <li>Ejecutar la aplicación, registrarse e iniciar sesión con las credenciales registradas.</li>
+            </ol>
+            <!-- Reemplaza estos textos por el contenido real de tu manual -->
+        </div>
+    </section>
+
+    <section class="manual" id="manual-administrador">
+        <div class="container">
+            <a class="volver" href="#manuales">&larr; Volver a los manuales</a>
+            <h2>Manual de Administrador</h2>
+            <h3>Introduccion</h3>
+            <p>El administrador es el responsable de gestionar, supervisar y mantener actualizada la información operativa dentro de la aplicación de escritorio de la residencia. Su función principal es garantizar el control correcto sobre el registro de estudiantes y la disponibilidad de las habitaciones en tiempo real.</p>
+            <br>
+            <h3>Acceso Administrativo</h3>
+            <p>Para ingresar al módulo de administración, el usuario debe abrir la aplicación de escritorio e iniciar sesión ingresando su correo electrónico y contraseña registrados. Si aún no dispone de acceso, debe crear una cuenta nueva en la pantalla de inicio registrando sus nombres, apellidos, su correo electrónico, contraseña para su usuario y número de teléfono.</p>
+            <P>Una vez registrado el administrador tiene acceso a las siguientes funciones del programa:</P>
+            <ul>
+                <li>Registrar, actualizar y eliminar usuarios y estudiantes.</li>
+                <li>Administrar el acceso mediante credenciales.</li>
+                <li>Visualizar el estado de las habitaciones por módulo y edificio.</li>
+            </ul>
+            <h3>Gestion de Usuario</h3>
+            <h4>¿Como crear un usuario?</h4>
+            <p>Para ingresar un usuario el administrador debe de dirigirse al menu e ingresar al apartado de Estudiante. Una vez ahi debe llenar los campos de:</p>
+            <ol>
+                <li>Nombres</li>
+                <li>Apellidos</li>
+                <li>Cedula</li>
+                <li>Carrera</li>
+                <li>Modulo</li>
+                <li>Habitacion</li>
+            </ol>
+            <p>Una vez los campos esten completos debe de presionar el boton de guardar y automaticamente se reflejara el nuevo usuario en la parte posterior.</p>
+            <h4> ¿Como actualizar o eliminar un usuario?</h4>
+            <ol>
+                <li>Para actualizar la informacion del usuario el administrador debe de hacer uso del filtro o buscador para insertar el nombre del usuario que desea editar, una vez lo encuentre debe de hacer click izquierdo sobre el usuario, luego seleccionar el campo a editar y una vez completado pulsar el boton de actualizar.</li>
+                <li>Para eliminar un usuario, el administrador debe hacer clic izquierdo sobre el registro que desea eliminar en la tabla y luego pulsar el botón Eliminar, presionar SI y luego ACEPTAR para eliminarlo definitivamente del sistema.</li>
+                <!--Completa ese parrafo mmg cuando te manden la info-->
+            </ol>
+            <h3>Seguridad y Recuperacion de Acceso</h3>
+            <ol>
+                <li>En caso de olvidar el correo de usuario el administrador debe presionar la opcion de "¿Olvidaste tu usuario?" y en la ventana emergente debera colocar el numero de telefono registrado a su usuario para que el sistema le muestre su correo.</li>
+                <li>La aplicación no cuenta actualmente con funciones de respaldo ni recuperación de datos. Por tanto, los registros eliminados no pueden recuperarse desde el sistema. Se recomienda verificar cuidadosamente la información antes de eliminarla.</li>
+            </ol>
+            <h3>Mantenimiento del sistema</h3>
+            <ol>
+                <li>Revisar periódicamente los usuarios activos.</li>
+                <li>Actualizar el estado de las habitaciones segun su disponibilidad.</li>
+                <li>Verificar que la información de las habitaciones y estudiantes estén al día.</li>
+            </ol>
+            <!-- Reemplaza estos textos por el contenido real de tu manual -->
+        </div>
+    </section>
+
+    <section class="manual" id="manual-desarrollador">
+        <div class="container">
+            <a class="volver" href="#manuales">← Volver a los manuales</a>
+            <h2>Manual de Desarrollador</h2>
+
+            <h3>Introducción</h3>
+            <p>El manual de desarrollador documenta la arquitectura interna, las clases principales, el diseño de la base de datos y los procedimientos técnicos del Sistema de Gestión de Residencias ITLA. Su propósito es guiar a cualquier programador en la configuración del entorno de trabajo, la compilación del código fuente y el mantenimiento o ampliación segura de cada módulo de la aplicación.</p>
+
+            <h3>Arquitectura y estructura del proyecto</h3>
+            <p>El proyecto SistemaResidencia es una aplicación de escritorio desarrollada en Java con Apache NetBeans bajo una arquitectura en 3 capas combinada con el patrón de diseño DAO (Data Access Object). Esta organización separa el diseño visual, las reglas del sistema y el acceso a la base de datos:</p>
+            <ul>
+                <li>Capa de Interfaz Gráfica (paquetes <code>vistas</code> e <code>imagenes</code>): Construida con Java Swing mediante ventanas principales (<code>JFrame</code>) y paneles modulares (<code>JPanel</code>) para el inicio de sesión, menús, formularios de registro y tablas de consulta.</li>
+                <li>Capa de Lógica de Negocio (paquete <code>Logica</code>): Contiene las clases entidad del sistema, los gestores encargados de validar reglas y datos (<code>Gestor*</code>) y la utilidad de seguridad de contraseñas (<code>PasswordUtil</code>).</li>
+                <li>Capa de Persistencia y Contratos (paquetes <code>Dao</code> y <code>persistencia</code>): Define las interfaces de acceso a datos (<code>DAO*</code>) y sus implementaciones reales en SQL (<code>*Impl</code>), conectándose a Microsoft SQL Server mediante la clase <code>Conexion</code> y el driver oficial JDBC.</li>
+            </ul>
+            <p>Dentro de Apache NetBeans, el código fuente se distribuye en los siguientes paquetes y carpetas principales:</p>
+            <ul>
+                <li><code>src/Dao/</code>: Interfaces Java que declaran las operaciones CRUD de cada entidad.</li>
+                <li><code>src/Logica/</code>: Clases modelo, clases gestoras con validaciones (<code>Gestor*</code>) y <code>PasswordUtil.java</code>.</li>
+                <li><code>src/persistencia/</code>: Clase de conexión JDBC (<code>Conexion.java</code>) e implementaciones SQL (<code>*Impl.java</code>).</li>
+                <li><code>src/vistas/</code>: Formularios Swing (<code>.java</code> y <code>.form</code>), control de sesión (<code>Sesion.java</code>) y utilidades visuales (<code>Servicios.java</code>).</li>
+                <li><code>src/imagenes/</code> y <code>src/org/netbeans/lib/awtextra/</code>: Recursos gráficos y librerías de posicionamiento visual (<code>AbsoluteLayout</code>).</li>
+                <li><code>libraries/</code>: Contiene el conector <code>mssql-jdbc-13.6.0.jre11.jar</code>.</li>
+                <li><code>nbproject/</code> y <code>build.xml</code>: Archivos de configuración y compilación Ant de Apache NetBeans.</li>
+            </ul>
+            <p>Cuando el usuario presiona un botón en una pantalla del paquete <code>vistas</code>, el formulario envía los datos al gestor correspondiente en <code>Logica</code>; este valida la información y llama a la interfaz del paquete <code>Dao</code>, cuya implementación en <code>persistencia</code> ejecuta la consulta en SQL Server a través de <code>Conexion</code> y devuelve los resultados a la interfaz.</p>
+
+            <h3>Clases y componentes principales</h3>
+            <p>En la interfaz gráfica las ventanas heredan de <code>javax.swing.JFrame</code> y los módulos internos heredan de <code>javax.swing.JPanel</code>, utilizando escuchadores de eventos de Swing (como <code>ActionListener</code>). En la capa de datos se utilizan las 11 interfaces del paquete <code>Dao</code> (<code>DAOUsuario</code>, <code>DAORol</code>, <code>DAOTelefonoUsuario</code>, <code>DAOCarrera</code>, <code>DAOEstudiante</code>, <code>DAOTelefonoEstudiante</code>, <code>DAOModulo</code>, <code>DAOHabitacion</code>, <code>DAOZonaComun</code>, <code>DAOAsignacionHabitacion</code> y <code>DAOIncidencia</code>), implementadas por sus respectivas clases <code>*Impl</code> en el paquete <code>persistencia</code>.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Clase / Grupo</th>
+                        <th>Paquete</th>
+                        <th>Función principal</th>
+                        <th>Atributos y métodos importantes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>Conexion</code></td>
+                        <td><code>persistencia</code></td>
+                        <td>Administra la conexión directa con Microsoft SQL Server usando JDBC.</td>
+                        <td>Parámetros de servidor, puerto, base de datos y método de obtención de <code>Connection</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>LoginView</code> y <code>MenuPrincipal</code></td>
+                        <td><code>vistas</code></td>
+                        <td>Controlan el inicio de sesión y la ventana principal con navegación entre paneles.</td>
+                        <td>Campos de credenciales, botones de acceso/registro, carga dinámica de <code>JPanel</code> y cierre de sesión.</td>
+                    </tr>
+                    <tr>
+                        <td><code>Sesion</code> y <code>Servicios</code></td>
+                        <td><code>vistas</code></td>
+                        <td>Mantienen los datos del usuario autenticado en memoria y proveen utilidades comunes a las vistas.</td>
+                        <td>Atributos estáticos del usuario activo y métodos auxiliares de interfaz y tablas.</td>
+                    </tr>
+                    <tr>
+                        <td><code>EstudiantesPanel</code>, <code>HabitacionesPanel</code>, <code>ModulosPanel</code>, <code>AsignacionesPanel</code>, <code>IncidenciasPanel</code>, <code>UsuariosPanel</code></td>
+                        <td><code>vistas</code></td>
+                        <td>Controlan los formularios, filtros, tablas (<code>JTable</code>) y acciones de cada módulo del sistema.</td>
+                        <td>Métodos para cargar tablas, limpiar formularios, capturar eventos de botones y mostrar alertas (<code>JOptionPane</code>).</td>
+                    </tr>
+                    <tr>
+                        <td><code>RegistroUsuarioView</code> y <code>RegistroEstudianteView</code></td>
+                        <td><code>vistas</code></td>
+                        <td>Ventanas dedicadas al alta y edición detallada de usuarios administrativos y estudiantes.</td>
+                        <td>Controles Swing de captura, validación visual de campos y envío hacia los gestores.</td>
+                    </tr>
+                    <tr>
+                        <td><code>Usuario</code>, <code>Rol</code>, <code>Estudiante</code>, <code>Carrera</code>, <code>Modulo</code>, <code>Habitacion</code>, <code>ZonaComun</code>, <code>AsignacionHabitacion</code>, <code>Incidencia</code>, <code>TelefonoUsuario</code>, <code>TelefonoEstudiante</code></td>
+                        <td><code>Logica</code></td>
+                        <td>Clases modelo que representan cada tabla de la base de datos como objetos en memoria.</td>
+                        <td>Atributos privados mapeados a las columnas SQL, constructores, <code>getters</code> y <code>setters</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>GestorUsuario</code>, <code>GestorEstudiante</code>, <code>GestorHabitacion</code>, <code>GestorModulo</code>, <code>GestorAsignacionHabitacion</code>, <code>GestorIncidencia</code>, <code>GestorCarrera</code>, <code>GestorRol</code>, <code>GestorZonaComun</code>, <code>GestorTelefonoUsuario</code>, <code>GestorTelefonoEstudiante</code></td>
+                        <td><code>Logica</code></td>
+                        <td>Validan los datos antes de guardar o modificar y coordinan las reglas de negocio entre vistas y DAO.</td>
+                        <td>Métodos de validación de campos obligatorios, verificación de duplicados/cupos y llamadas a interfaces <code>DAO*</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>DAOUsuarioImpl</code>, <code>DAOEstudianteImpl</code>, <code>DAOHabitacionImpl</code>, <code>DAOModuloImpl</code>, <code>DAOAsignacionHabitacionImpl</code>, <code>DAOIncidenciaImpl</code> (y demás <code>*Impl</code>)</td>
+                        <td><code>persistencia</code></td>
+                        <td>Ejecutan las operaciones de guardar, consultar, modificar y cambiar estado en SQL Server.</td>
+                        <td>Consultas SQL parametrizadas mediante <code>PreparedStatement</code> y lectura de registros con <code>ResultSet</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>PasswordUtil</code></td>
+                        <td><code>Logica</code></td>
+                        <td>Gestiona la seguridad y transformación criptográfica (hash) de las contraseñas.</td>
+                        <td>Métodos estáticos para generar y verificar el hash de contraseñas antes de consultar o guardar en <code>Usuario</code>.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Base de datos</h3>
+            <ul>
+                <li>Gestor de base de datos: Microsoft SQL Server.</li>
+                <li>Nombre de la base de datos: <code>ResidenciaITLA</code> (definido en la cadena de conexión de <code>src/persistencia/Conexion.java</code>).</li>
+                <li>Conexión y archivo de configuración: Se conecta mediante el driver <code>mssql-jdbc-13.6.0.jre11.jar</code> configurado en la clase <code>src/persistencia/Conexion.java</code>.</li>
+                <li>Creación y datos iniciales: La base de datos se crea ejecutando el script SQL del proyecto en SQL Server Management Studio (SSMS). Para que el sistema opere correctamente desde el primer arranque, deben insertarse registros iniciales en las tablas catálogo <code>Rol</code> y <code>Carrera</code>, además de un usuario administrador activo en <code>Usuario</code>.</li>
+            </ul>
+            <p>El modelo relacional está compuesto por 11 tablas conectadas mediante claves primarias (PK) y foráneas (FK):</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tabla</th>
+                        <th>Clave Primaria (PK)</th>
+                        <th>Claves Foráneas (FK) y Relaciones</th>
+                        <th>Campos y tipos de datos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>Rol</code></td>
+                        <td><code>idRol</code> (INT)</td>
+                        <td>Relación 1:N con <code>Usuario</code>.</td>
+                        <td><code>idRol</code> (INT), <code>nombreRol</code> (VARCHAR).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Usuario</code></td>
+                        <td><code>idUsuario</code> (INT)</td>
+                        <td><code>idRol</code> (FK → <code>Rol</code>). Relación 1:N con <code>Telefono_Usuario</code>, <code>asignacion_habitacion</code> e <code>incidencias</code>.</td>
+                        <td><code>idUsuario</code> (INT), <code>idRol</code> (INT), <code>nombre</code> (VARCHAR), <code>apellido</code> (VARCHAR), <code>correo</code> (VARCHAR), <code>contrasenaHash</code> (VARCHAR), <code>fechaCreacion</code> (DATETIME), <code>activo</code> (BIT).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Telefono_Usuario</code></td>
+                        <td><code>idTelefonoUsuario</code> (INT)</td>
+                        <td><code>idUsuario</code> (FK → <code>Usuario</code>).</td>
+                        <td><code>idTelefonoUsuario</code> (INT), <code>idUsuario</code> (INT), <code>numero</code> (VARCHAR), <code>tipoTelefono</code> (VARCHAR), <code>esPrincipal</code> (BIT), <code>activo</code> (BIT).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Carrera</code></td>
+                        <td><code>idCarrera</code> (INT)</td>
+                        <td>Relación 1:N con <code>Estudiante</code>.</td>
+                        <td><code>idCarrera</code> (INT), <code>nombreCarrera</code> (VARCHAR).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Estudiante</code></td>
+                        <td><code>idEstudiante</code> (INT)</td>
+                        <td><code>idCarrera</code> (FK → <code>Carrera</code>). Relación 1:N con <code>Telefono_Estudiante</code>, <code>asignacion_habitacion</code> e <code>incidencias</code>.</td>
+                        <td><code>idEstudiante</code> (INT), <code>idCarrera</code> (INT), <code>matricula</code> (VARCHAR), <code>nombre</code> (VARCHAR), <code>apellido</code> (VARCHAR), <code>correoInstitucional</code> (VARCHAR), <code>cedula</code> (VARCHAR), <code>categoriaAlojamiento</code> (VARCHAR), <code>activo</code> (BIT).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Telefono_Estudiante</code></td>
+                        <td><code>idTelefonoEstudiante</code> (INT)</td>
+                        <td><code>idEstudiante</code> (FK → <code>Estudiante</code>).</td>
+                        <td><code>idTelefonoEstudiante</code> (INT), <code>idEstudiante</code> (INT), <code>numero</code> (VARCHAR), <code>tipoTelefono</code> (VARCHAR), <code>esPrincipal</code> (BIT).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Modulo</code></td>
+                        <td><code>idModulo</code> (INT)</td>
+                        <td>Relación 1:N con <code>Habitacion</code> y <code>Zona_Comun</code>.</td>
+                        <td><code>idModulo</code> (INT), <code>nombreModulo</code> (VARCHAR), <code>cantidadPisos</code> (INT), <code>generoPermitido</code> (VARCHAR), <code>activo</code> (BIT).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Zona_Comun</code></td>
+                        <td><code>idZonaComun</code> (INT)</td>
+                        <td><code>idModulo</code> (FK → <code>Modulo</code>, permite NULL). Relación 1:N con <code>incidencias</code>.</td>
+                        <td><code>idZonaComun</code> (INT), <code>idModulo</code> (INT NULL), <code>nombreZona</code> (VARCHAR), <code>tipoZona</code> (VARCHAR), <code>piso</code> (INT NULL), <code>descripcion</code> (VARCHAR), <code>activo</code> (BIT).</td>
+                    </tr>
+                    <tr>
+                        <td><code>Habitacion</code></td>
+                        <td><code>idHabitacion</code> (INT)</td>
+                        <td><code>idModulo</code> (FK → <code>Modulo</code>). Restricción <code>UNIQUE (idModulo, piso, letraHabitacion)</code>. Relación 1:N con <code>asignacion_habitacion</code> e <code>incidencias</code>.</td>
+                        <td><code>idHabitacion</code> (INT), <code>idModulo</code> (INT), <code>letraHabitacion</code> (VARCHAR), <code>piso</code> (INT), <code>capacidad</code> (INT), <code>estado</code> (VARCHAR), <code>activo</code> (BIT).</td>
+                    </tr>
+                    <tr>
+                        <td><code>asignacion_habitacion</code></td>
+                        <td><code>idAsignacion</code> (INT)</td>
+                        <td><code>idEstudiante</code> (FK → <code>Estudiante</code>), <code>idHabitacion</code> (FK → <code>Habitacion</code>), <code>idUsuario</code> (FK → <code>Usuario</code>).</td>
+                        <td><code>idAsignacion</code> (INT), <code>idEstudiante</code> (INT), <code>idHabitacion</code> (INT), <code>idUsuario</code> (INT), <code>fechaInicio</code> (DATE), <code>fechaFin</code> (DATE), <code>estadoAsignacion</code> (VARCHAR).</td>
+                    </tr>
+                    <tr>
+                        <td><code>incidencias</code></td>
+                        <td><code>idIncidencia</code> (INT)</td>
+                        <td><code>idUsuarioRegistro</code> (FK → <code>Usuario</code>), <code>idEstudianteRelacionado</code> (FK NULL), <code>idHabitacion</code> (FK NULL), <code>idZonaComun</code> (FK NULL).</td>
+                        <td><code>idIncidencia</code> (INT), <code>idUsuarioRegistro</code> (INT), <code>idEstudianteRelacionado</code> (INT NULL), <code>idHabitacion</code> (INT NULL), <code>idZonaComun</code> (INT NULL), <code>titulo</code> (VARCHAR), <code>descripcion</code> (VARCHAR), <code>tipoIncidencia</code> (VARCHAR), <code>estado</code> (VARCHAR), <code>fechaHoraRegistro</code> (DATETIME), <code>fechaHoraCierre</code> (DATETIME NULL).</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Configuración del entorno de desarrollo</h3>
+            <ul>
+                <li>Software requerido: Java Development Kit (JDK 25 o 26), Apache NetBeans IDE y Microsoft SQL Server junto con SQL Server Management Studio (SSMS).</li>
+                <li>Dependencias del proyecto: Driver JDBC <code>libraries/mssql-jdbc-13.6.0.jre11.jar</code> referenciado en <code>nbproject/project.properties</code>.</li>
+                <li>Ubicación de archivos de configuración: Los parámetros de conexión a SQL Server se encuentran en <code>src/persistencia/Conexion.java</code>, y la configuración de compilación y librerías en <code>nbproject/project.properties</code> y <code>manifest.mf</code>.</li>
+                <li>Variables de entorno: Configurar <code>JAVA_HOME</code> con la ruta del JDK 25/26 y agregar <code>%JAVA_HOME%\bin</code> a la variable <code>PATH</code> del sistema operativo.</li>
+                <li>Parámetros para cambiar de base de datos: En <code>src/persistencia/Conexion.java</code> se deben actualizar la dirección del servidor (IP o <code>localhost</code>), el puerto (<code>1433</code>), el nombre de la base de datos, el usuario y la contraseña de SQL Server.</li>
+                <li>Errores frecuentes de configuración: <code>ClassNotFoundException</code> (cuando falta vincular <code>mssql-jdbc-13.6.0.jre11.jar</code> en Libraries) o error de conexión TCP/IP (cuando el servicio de SQL Server está apagado o la autenticación mixta SQL no está habilitada).</li>
+            </ul>
+
+            <h3>Instalación, compilación y ejecución del código</h3>
+            <ol>
+                <li>Obtener el código fuente: Descomprimir la carpeta del proyecto <code>SistemaResidencia</code> en una ruta local sin caracteres especiales.</li>
+                <li>Preparar la base de datos: Crear la base de datos y sus tablas en SQL Server. El servidor SQL Server debe estar activo y accesible antes de compilar y ejecutar el proyecto.</li>
+                <li>Abrir en NetBeans: Ir a File → Open Project, seleccionar la carpeta <code>SistemaResidencia</code> y confirmar que no aparezcan alertas de referencias rotas en Libraries.</li>
+                <li>Compilar el código: Hacer clic derecho sobre el proyecto y ejecutar Clean and Build (<code>Shift + F11</code>), lo cual ejecuta las tareas de <code>build.xml</code> y genera los archivos <code>.class</code> en <code>build/classes/</code>.</li>
+                <li>Ejecutar el sistema: Presionar Run Project (<code>F6</code>). El sistema arranca desde la vista de inicio de sesión <code>vistas.LoginView</code> (definida como clase principal del proyecto).</li>
+                <li>Generación del ejecutable: Al compilar con Clean and Build, NetBeans empaqueta la aplicación en formato <code>.jar</code> dentro de la carpeta <code>dist/SistemaResidencia.jar</code> junto con la carpeta <code>dist/lib/</code> que contiene el driver JDBC.</li>
+            </ol>
+
+            <p>Estructura del proyecto de interfaz gráfica (<code>resigrafica</code>) en Apache NetBeans IDE 31:</p>
+            <img src="imagenes/netbeans-estructura.jpg" alt="Árbol de carpetas del proyecto y vista de diseño de LoginView en NetBeans">
+
+            <p>Compilación y ejecución exitosa (BUILD SUCCESS):</p>
+            <img src="imagenes/netbeans-compilacion.jpg" alt="Consola de NetBeans mostrando BUILD SUCCESS">
+            
+            <p>Errores comunes en compilación y solución:</p>
+            <ul>
+                <li>Plataforma JDK no encontrada: Abrir Properties → Libraries → Java Platform y seleccionar el JDK 25 o 26 instalado en el equipo.</li>
+                <li>Fallo de conexión al iniciar (<code>SQLException</code>): Revisar que el usuario, contraseña y puerto en <code>Conexion.java</code> coincidan con la instancia de SQL Server en ejecución.</li>
+            </ul>
+
+            <h3>Funcionamiento interno de los módulos</h3>
+            <p>Todos los módulos comparten una misma arquitectura de ejecución: al presionar un botón (Guardar, Buscar, Actualizar o Eliminar/Desactivar), la vista en <code>vistas</code> captura los datos, invoca al gestor correspondiente en <code>Logica</code> para validar reglas y formatos, y este ejecuta la operación mediante <code>persistencia</code> dentro de bloques <code>try-catch</code> que muestran mensajes claros al usuario con <code>JOptionPane</code>:</p>
+            <ul>
+                <li>Módulo de Autenticación y Usuarios (<code>LoginView</code>, <code>RegistroUsuarioView</code>, <code>UsuariosPanel</code>, <code>Sesion</code>, <code>GestorUsuario</code>, <code>DAOUsuarioImpl</code>): Valida el correo y la contraseña cifrada mediante <code>PasswordUtil</code>, verifica que <code>activo = 1</code>, guarda la sesión del usuario en <code>Sesion</code> y gestiona los teléfonos en <code>DAOTelefonoUsuarioImpl</code>.</li>
+                <li>Módulo de Estudiantes (<code>EstudiantesPanel</code>, <code>RegistroEstudianteView</code>, <code>IngresarEstudiantePanel</code>, <code>GestorEstudiante</code>, <code>DAOEstudianteImpl</code>): Valida matrícula, cédula, correo institucional y carrera (<code>DAOCarreraImpl</code>), evitando duplicados y registrando los teléfonos del estudiante en <code>DAOTelefonoEstudianteImpl</code>.</li>
+                <li>Módulo de Infraestructura (<code>ModulosPanel</code>, <code>HabitacionesPanel</code>, <code>GestorModulo</code>, <code>GestorHabitacion</code>, <code>GestorZonaComun</code>): Administra edificios (<code>Modulo</code>), zonas compartidas (<code>Zona_Comun</code>) y habitaciones (<code>Habitacion</code>), validando que no se repita la combinación de módulo, piso y letra de habitación.</li>
+                <li>Módulo de Asignación de Habitaciones (<code>AsignacionesPanel</code>, <code>GestorAsignacionHabitacion</code>, <code>DAOAsignacionHabitacionImpl</code>): Depende directamente de los módulos de Estudiantes, Habitaciones y Usuarios. Antes de registrar una asignación, verifica que el estudiante esté activo, que la habitación tenga cupos disponibles según su <code>capacidad</code> y guarda el usuario que realizó la operación.</li>
+                <li>Módulo de Incidencias (<code>IncidenciasPanel</code>, <code>GestorIncidencia</code>, <code>DAOIncidenciaImpl</code>): Depende de Usuarios y se vincula opcionalmente con Estudiantes, Habitaciones o Zonas Comunes. Permite registrar el reporte con fecha automática, cambiar su estado y registrar la fecha de cierre al resolverlo.</li>
+            </ul>
+
+            <h3>Seguridad del sistema</h3>
+            <ul>
+                <li>Control de acceso y autenticación: Ningún módulo operativo es accesible sin autenticarse previamente en <code>LoginView</code>. La clase <code>Sesion</code> mantiene el contexto del usuario conectado y bloquea cuentas marcadas como inactivas (<code>activo = 0</code>).</li>
+                <li>Roles y permisos: Cada cuenta está asociada a un registro de la tabla <code>Rol</code> (gestionado por <code>GestorRol</code> y <code>DAORolImpl</code>) para diferenciar los niveles de acceso administrativo dentro de <code>MenuPrincipal</code>.</li>
+                <li>Protección de contraseñas: La clase <code>Logica.PasswordUtil</code> transforma las claves mediante hash antes de guardarlas o compararlas contra la columna <code>contrasenaHash</code>, evitando almacenar contraseñas en texto plano.</li>
+                <li>Validación y prevención de ataques: Los gestores en <code>Logica</code> validan campos vacíos, formatos y longitudes antes de llegar a la base de datos, mientras que todas las consultas en <code>persistencia</code> usan <code>PreparedStatement</code> con parámetros (<code>?</code>) para evitar inyección SQL. Además, se emplea borrado lógico (<code>activo</code>) para conservar la auditoría de registros.</li>
+                <li>Datos sensibles y recomendaciones: El sistema almacena cédulas, matrículas, teléfonos, correos y hashes de contraseñas. Se recomienda proteger el acceso al archivo <code>Conexion.java</code> y utilizar credenciales de SQL Server con permisos limitados únicamente a la base de datos del sistema.</li>
+            </ul>
+
+            <h3>Pruebas y mantenimiento</h3>
+            <ul>
+                <li>Pruebas realizadas: Pruebas funcionales manuales desde Apache NetBeans sobre cada formulario Swing, pruebas de validación de campos vacíos o duplicados en los gestores, pruebas de cifrado en <code>PasswordUtil</code> y verificación directa de registros en SQL Server Management Studio.</li>
+                <li>Verificación antes de publicar cambios: Antes de generar un nuevo <code>.jar</code> en <code>dist/</code>, se debe comprobar el flujo crítico completo: inicio de sesión, registro de estudiante, asignación de habitación con control de capacidad y registro/cierre de incidencias.</li>
+                <li>Partes críticas del código: Se debe tener especial cuidado al modificar <code>src/persistencia/Conexion.java</code>, <code>src/Logica/PasswordUtil.java</code>, los nombres de columnas SQL dentro de <code>src/persistencia/*Impl.java</code> y las reglas de cupos en <code>GestorAsignacionHabitacion.java</code>.</li>
+                <li>Guía para agregar nuevas funcionalidades: Mantener siempre la separación en 3 capas: 1) crear o modificar la tabla en SQL Server, 2) crear la clase entidad y su <code>Gestor*</code> en <code>Logica</code>, 3) definir la interfaz en <code>Dao</code> e implementarla en <code>persistencia</code>, y 4) diseñar el nuevo formulario o <code>JPanel</code> en <code>vistas</code>.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer id="soporte">
+        <div class="container">
+            <div class="soporte-info">
+                <h2>Soporte</h2>
+                <p>¿Tienes dudas con el sistema o los manuales? Escríbenos o llámanos.</p>
+                <ul>
+                    <li><strong>Correo:</strong> <a href="mailto:soporte.residencia@itla.edu.do">soporte.residencia@itla.edu.do</a></li>
+                    <li><strong>Teléfono:</strong> <a href="tel:+18095550000">(809) 555-0000</a></li>
+                    <li><strong>Horario:</strong> lunes a viernes, 8:00 a. m. a 5:00 p. m.</li>
+                    <li><strong>Ubicación:</strong> Instituto Tecnológico de las Américas (ITLA), Residencia estudiantil</li>
+                </ul>
+            </div>
+            <p class="copy">&copy; Sistema de Documentación ITLA 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
