@@ -99,6 +99,9 @@ Alondra Alcántara — 2026-0149
 Breidy Martínez — 2026-0189
 
 💬 Documentacion
+
 Yomairy Mercedes - 2026-0084
 Joshua Mariano - 2026-0119
+
+
 <div align="center"> <sub>Proyecto Final de Programación 1 · Equipo 2</sub> </div>
